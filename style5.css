@@ -1,0 +1,69 @@
+/* 1. Viết quy tắc CSS cho thẻ nội dung (body) để sửa đổi thuộc tính họ phông chữ và kích thước phông chữ */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    color: #222222; /* Màu chữ tối để đảm bảo độ tương phản cao */
+    background-color: #f9f9f9;
+}
+
+/* 2. Viết quy tắc CSS cho thẻ tiêu đề (header) để sửa đổi thuộc tính màu nền */
+header {
+    background-color: #1a365d; /* Màu xanh đậm */
+    padding: 20px;
+}
+
+/* 3. Viết quy tắc CSS cho thẻ nav để sửa đổi thuộc tính màu nền */
+nav {
+    background-color: #2b6cb0; /* Màu xanh trung tính, phân biệt với header */
+    padding: 10px;
+}
+
+/* 4. Viết quy tắc CSS cho thẻ chính (main) để sửa đổi màu nền và thuộc tính kích thước phông chữ */
+main {
+    background-color: #ffffff; /* Nền trắng để chữ đen dễ đọc nhất (Pass WAVE) */
+    font-size: 18px;
+    padding: 20px;
+    min-height: 400px;
+}
+
+/* 5. Viết quy tắc CSS cho thẻ chân trang (footer) để sửa đổi thuộc tính màu nền */
+footer {
+    background-color: #2d3748; /* Màu xám đậm */
+    color: #ffffff; /* Chữ trắng trên nền tối để đạt độ tương phản */
+    padding: 15px;
+    text-align: center;
+}
+
+/* 6. Viết quy tắc CSS cho thẻ li để sửa đổi các thuộc tính hiển thị và chiều rộng */
+li {
+    display: inline-block; /* Chuyển danh sách thành hàng ngang theo yêu cầu */
+    width: 120px;
+    margin-right: 10px;
+}
+
+/* 7. Viết quy tắc CSS cho thẻ h1 để sửa đổi căn chỉnh văn bản, họ phông chữ và thuộc tính màu sắc */
+h1 {
+    text-align: center;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #ffffff; /* Chữ trắng nổi bật trên nền header xanh đậm (Đạt chuẩn tương phản WAVE) */
+    margin: 0;
+}
+
+/* 8. Viết quy tắc CSS cho thẻ p để sửa đổi thuộc tính chiều cao dòng */
+p {
+    line-height: 1.6; /* Tăng khoảng cách dòng giúp dễ đọc hơn */
+    color: #2d3748;
+}
+
+/* CSS Bổ sung: Đảm bảo các thẻ liên kết trong thẻ li/nav rõ ràng, không bị lỗi tương phản */
+nav a, li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover, li a:hover {
+    text-decoration: underline;
+}
